@@ -1,0 +1,4 @@
+/bin/
+*.exe
+auth
+.DS_Store
